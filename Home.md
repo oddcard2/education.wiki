@@ -2,6 +2,6 @@
 ## Linear algrebra
 
 [[Basis|Linear space basis]]
-[Matrix]
-[Operator]
+[[Matrix]]
+[[Lienar Operator]]
 
