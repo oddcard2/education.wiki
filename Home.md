@@ -1,6 +1,7 @@
 # Math objects
 ## Linear algrebra
-[Basis](Linear space basis)
+
+[[Basis|Linear space basis]]
 [Matrix]
 [Operator]
 
